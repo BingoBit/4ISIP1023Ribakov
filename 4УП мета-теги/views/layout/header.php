@@ -56,7 +56,7 @@ $currentPage = query('page') ?: 'home';
        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
 
-       ym(114183546, "init", {
+       ym(115160375, "init", {
             clickmap:true,
             trackLinks:true,
             accurateTrackBounce:true,
@@ -66,11 +66,11 @@ $currentPage = query('page') ?: 'home';
            var a = e.target.closest && e.target.closest('a');
            if (!a || typeof ym !== 'function') return;
            if ((a.textContent || '').replace(/\s+/g, ' ').indexOf('Разместить заказ') !== -1) {
-               ym(114183546, 'reachGoal', 'click_place_order');
+               ym(115160375, 'reachGoal', 'click_place_order');
            }
        });
     </script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/114183546" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <noscript><div><img src="https://mc.yandex.ru/watch/115160375" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <!-- /Yandex.Metrika counter -->
 </head>
 <body>
